@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>最新消息 - 黑面琵鷺保育中心</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 導航欄 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-section">
+                    <a href="index.html">
+                        <img src="./黑面琵鷺保育協會照片/bfsa logo -04.png" alt="BFSA LOGO" class="logo-img">
+                    </a>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首頁</a></li>
+                <li><a href="about.html">關於我們</a></li>
+                <li><a href="news.html" class="active">最新消息</a></li>
+                <li><a href="work.html">我們的工作</a></li>
+                <li><a href="wetland.html">濕地認養</a></li>
+                <li><a href="support.html">支持我們</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 頁面標題 -->
+    <section class="page-header hero-header">
+        <div class="hero-header-bg news-bg"></div>
+        <div class="hero-header-overlay"></div>
+        <div class="container hero-header-content">
+            <h1>最新消息</h1>
+            <p>獲取最新的保育資訊、活動消息和重要公告</p>
+        </div>
+    </section>
+
+    <!-- 最新消息區域 -->
+    <section class="news-section">
+        <div class="container">
+            <!-- 新聞頁面標題 -->
+            <div class="news-page-header">
+                <h2>最新消息</h2>
+                <p>掌握黑面琵鷺保育的最新動態，了解我們的保育工作進展與成果</p>
+            </div>
+
+            <!-- 搜索框 -->
+            <div class="news-search">
+                <input type="text" placeholder="搜尋最新消息..." id="newsSearch">
+            </div>
+
+            <!-- 新聞過濾器 -->
+            <div class="news-filters">
+                <button class="filter-btn active" data-category="all">全部消息</button>
+                <button class="filter-btn" data-category="會務訊息">會務訊息</button>
+                <button class="filter-btn" data-category="活動宣傳">活動宣傳</button>
+                <button class="filter-btn" data-category="國際合作">國際合作</button>
+                <button class="filter-btn" data-category="公民科學">公民科學</button>
+            </div>
+
+            <!-- 重新設計的新聞網格 -->
+            <div class="news-modern-grid">
+                <article class="news-modern-card" data-category="會務訊息">
+                    <div class="news-card-visual">
+                        <div class="news-image-container">
+                            <img src="./drive-download-20250708T132503Z-1-001拷貝/01 夏候鳥直播/未編輯圖片/主image.png" alt="2025夏候鳥繁殖直播啟動">
+                            <div class="news-overlay">
+                                <div class="news-overlay-content">
+                                    <a href="news-detail-01.html" class="read-more-text">閱讀更多</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="news-card-body">
+                        <div class="news-meta-modern">
+                            <span class="news-date-modern">2025年4月15日</span>
+                            <span class="news-time">下午 2:30</span>
+                        </div>
+                        <h3 class="news-title-modern">2025夏候鳥繁殖直播啟動</h3>
+                        <p class="news-excerpt">透過直播技術，讓大眾親眼見證夏候鳥的繁殖過程，推廣生態教育與保育觀念。</p>
+                        <div class="news-footer-modern">
+                            <span class="news-author">學會秘書處</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-modern-card" data-category="會務訊息">
+                    <div class="news-card-visual">
+                        <div class="news-image-container">
+                            <img src="./drive-download-20250708T132503Z-1-001拷貝/02 冬季渡冬水鳥直播/未編輯圖片/主image.jpg" alt="黑面琵鷺的冬季物語">
+                            <div class="news-overlay">
+                                <div class="news-overlay-content">
+                                    <a href="news-detail-02.html" class="read-more-text">閱讀更多</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="news-card-body">
+                        <div class="news-meta-modern">
+                            <span class="news-date-modern">2025年4月12日</span>
+                            <span class="news-time">上午 10:00</span>
+                        </div>
+                        <h3 class="news-title-modern">黑面琵鷺的冬季物語直播</h3>
+                        <p class="news-excerpt">探索黑面琵鷺在冬季的棲息地與生活習性，記錄珍貴的冬季行為資料。</p>
+                        <div class="news-footer-modern">
+                            <span class="news-author">學會秘書處</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-modern-card" data-category="活動宣傳">
+                    <div class="news-card-visual">
+                        <div class="news-image-container">
+                            <img src="./drive-download-20250708T132503Z-1-001拷貝/03 AI 智能賞鳥亭啟用/未編輯圖片/主image.JPG" alt="AI雲端智慧賞鳥亭啟用">
+                            <div class="news-overlay">
+                                <div class="news-overlay-content">
+                                    <a href="news-detail-03.html" class="read-more-text">閱讀更多</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="news-card-body">
+                        <div class="news-meta-modern">
+                            <span class="news-date-modern">2025年4月10日</span>
+                            <span class="news-time">全天活動</span>
+                        </div>
+                        <h3 class="news-title-modern">AI雲端智慧賞鳥亭啟用</h3>
+                        <p class="news-excerpt">結合AI技術與雲端系統，提供智慧化的賞鳥體驗，提升大眾對鳥類的認識。</p>
+                        <div class="news-footer-modern">
+                            <span class="news-author">學會秘書處</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-modern-card" data-category="國際合作">
+                    <div class="news-card-visual">
+                        <div class="news-image-container">
+                            <img src="./drive-download-20250708T132503Z-1-001拷貝/04 BFS全球普查/未編輯圖片/主imqge.jpg" alt="2025年學會參與黑面琵鷺普查盛事">
+                            <div class="news-overlay">
+                                <div class="news-overlay-content">
+                                    <a href="news-detail-04.html" class="read-more-text">閱讀更多</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="news-card-body">
+                        <div class="news-meta-modern">
+                            <span class="news-date-modern">2025年4月8日</span>
+                            <span class="news-time">下午 3:00</span>
+                        </div>
+                        <h3 class="news-title-modern">2025年學會參與黑面琵鷺普查盛事</h3>
+                        <p class="news-excerpt">參與全球同步黑面琵鷺普查，為保育工作貢獻心力，建立國際合作關係。</p>
+                        <div class="news-footer-modern">
+                            <span class="news-author">學會秘書處</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-modern-card" data-category="會務訊息">
+                    <div class="news-card-visual">
+                        <div class="news-image-container">
+                            <img src="./drive-download-20250708T132503Z-1-001拷貝/05 國產署認養評鑒/未編輯圖片/主image.png" alt="國產署認養土地評鑒肯定">
+                            <div class="news-overlay">
+                                <div class="news-overlay-content">
+                                    <a href="news-detail-06.html" class="read-more-text">閱讀更多</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="news-card-body">
+                        <div class="news-meta-modern">
+                            <span class="news-date-modern">2025年4月3日</span>
+                            <span class="news-time">上午 9:30</span>
+                        </div>
+                        <h3 class="news-title-modern">國產署認養土地評鑒肯定本會推動AIoT管理與國際交流成果豐碩</h3>
+                        <p class="news-excerpt">國產署對本會認養的土地管理成果給予高度肯定，特別是在推動AIoT智慧管理系統與國際交流合作方面的傑出表現。</p>
+                        <div class="news-footer-modern">
+                            <span class="news-author">學會秘書處</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-modern-card" data-category="公民科學">
+                    <div class="news-card-visual">
+                        <div class="news-image-container">
+                            <img src="./drive-download-20250708T132503Z-1-001拷貝/05 NYBC 2025公民科學/未編輯圖片/主image.JPG" alt="公民科學齊參與">
+                            <div class="news-overlay">
+                                <div class="news-overlay-content">
+                                    <a href="news-detail-05.html" class="read-more-text">閱讀更多</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="news-card-body">
+                        <div class="news-meta-modern">
+                            <span class="news-date-modern">2025年4月5日</span>
+                            <span class="news-time">下午 2:00</span>
+                        </div>
+                        <h3 class="news-title-modern">公民科學齊參與</h3>
+                        <p class="news-excerpt">邀請全民參與鳥類觀察與保育工作，建立更完整的鳥類資料庫。</p>
+                        <div class="news-footer-modern">
+                            <span class="news-author">學會秘書處</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- 分頁 -->
+            <div class="news-pagination">
+                <button class="pagination-btn active">1</button>
+                <button class="pagination-btn">2</button>
+                <button class="pagination-btn">3</button>
+                <button class="pagination-btn">下一頁</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 行事曆區域 -->
+    <section class="calendar-section">
+        <div class="container">
+            <div class="calendar-header">
+                <h2>活動行事曆</h2>
+                <p>2025年活動行事曆</p>
+            </div>
+            
+            <div class="calendar-container">
+                <div class="calendar-layout">
+                    <div class="calendar-main">
+                        <div class="monthly-calendar">
+                            <div class="calendar-nav">
+                                <button class="calendar-nav-btn" id="prevMonthBtn">
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <h3 class="current-month" id="currentMonthEl">2025年1月</h3>
+                                <button class="calendar-nav-btn" id="nextMonthBtn">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="calendar-grid">
+                                <div class="calendar-weekdays">
+                                    <div class="weekday">週日</div>
+                                    <div class="weekday">週一</div>
+                                    <div class="weekday">週二</div>
+                                    <div class="weekday">週三</div>
+                                    <div class="weekday">週四</div>
+                                    <div class="weekday">週五</div>
+                                    <div class="weekday">週六</div>
+                                </div>
+                                <div class="calendar-days" id="calendarDaysEl">
+                                    <!-- 動態生成的日期 -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="calendar-sidebar">
+                        <div class="calendar-events-summary">
+                            <h4>本月活動</h4>
+                            <div class="event-summary">
+                                <div class="event-dot"></div>
+                                <span>1月20日：2025夏候鳥繁殖直播啟動</span>
+                            </div>
+                            <div class="event-summary">
+                                <div class="event-dot"></div>
+                                <span>1月15日：黑面琵鷺的冬季物語直播</span>
+                            </div>
+                            <div class="event-summary">
+                                <div class="event-dot"></div>
+                                <span>1月10日：AI雲端智慧賞鳥亭啟用</span>
+                            </div>
+                            <div class="event-summary">
+                                <div class="event-dot"></div>
+                                <span>1月5日：黑面琵鷺全球同步普查</span>
+                            </div>
+                        </div>
+                        
+                        <div class="calendar-legend">
+                            <h4>圖例說明</h4>
+                            <div class="legend-items">
+                                <div class="legend-item">
+                                    <div class="legend-dot monthly-meeting"></div>
+                                    <span>月會活動</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-dot qigu-survey"></div>
+                                    <span>七股地區長期鳥類調查</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-dot global-census"></div>
+                                    <span>黑面琵鷺全球普查</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-dot tainan-census"></div>
+                                    <span>台南地區黑面琵鷺聯合普查</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-dot sanbao-census"></div>
+                                    <span>台南地區三寶普查</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-dot ring-habitat"></div>
+                                    <span>腳環與棲地調查</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-dot other-activities"></div>
+                                    <span>其他活動</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁腳 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>社團法人台灣黑面琵鷺保育學會</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> (06) 7801350</p>
+                        <p><i class="fas fa-envelope"></i> taiwan.bfsa@gmail.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 724031 台南市七股區頂山里153之2號</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>快速連結</h4>
+                    <ul>
+                        <li><a href="about.html">關於我們</a></li>
+                        <li><a href="news.html">最新消息</a></li>
+                        <li><a href="work.html">我們的工作</a></li>
+                        <li><a href="wetland.html">濕地認養</a></li>
+                        <li><a href="support.html">支持我們</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>關注我們</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/bfsaTaiwan" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>學會位置</h4>
+                    <div class="footer-map">
+                        <iframe
+                            src="https://www.google.com/maps?q=頂山國小&z=17&output=embed&markers=color:red%7C頂山國小"
+                            width="100%" height="200" style="border:0;border-radius:8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 社團法人台灣黑面琵鷺保育學會. 版權所有.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // 新聞過濾功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const newsCards = document.querySelectorAll('.news-modern-card');
+            const searchInput = document.getElementById('newsSearch');
+
+            // 過濾按鈕功能
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const category = this.getAttribute('data-category');
+                    
+                    // 更新按鈕狀態
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // 過濾新聞卡片
+                    newsCards.forEach(card => {
+                        const cardCategory = card.getAttribute('data-category');
+                        if (category === 'all' || cardCategory === category) {
+                            card.style.display = 'block';
+                            card.style.animation = 'fadeInUp 0.6s ease forwards';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // 搜索功能
+            searchInput.addEventListener('input', function() {
+                const searchTerm = this.value.toLowerCase();
+                
+                newsCards.forEach(card => {
+                    const title = card.querySelector('.news-title-modern').textContent.toLowerCase();
+                    const excerpt = card.querySelector('.news-excerpt').textContent.toLowerCase();
+                    
+                    if (title.includes(searchTerm) || excerpt.includes(searchTerm)) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html> 

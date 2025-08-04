@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>支持我們 - 黑面琵鷺保育中心</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+      :root {
+        --primary-color: #4caf50;
+        --text-color: #222;
+        --light-gray: #f9f9f9;
+        --border-color: #ddd;
+        --font-family: 'Helvetica Neue', 'Noto Sans TC', sans-serif;
+      }
+      .layout {
+        display: flex;
+        flex-direction: row;
+        max-width: 1200px;
+        margin: 60px auto;
+        padding: 0 20px;
+        gap: 40px;
+      }
+      .main-content {
+        flex: 2;
+        max-width: 700px;
+      }
+      .side-info {
+        flex: 1;
+        position: sticky;
+        top: 40px;
+        align-self: start;
+        font-size: 15px;
+      }
+      label {
+        display: block;
+        margin-top: 24px;
+        margin-bottom: 6px;
+        font-size: 15px;
+        color: #444;
+      }
+      input, select {
+        width: 100%;
+        font-size: 16px;
+        padding: 10px 12px;
+        border: 1px solid var(--border-color);
+        border-radius: 4px;
+        background-color: #fafafa;
+        transition: border 0.3s;
+      }
+      input:focus, select:focus {
+        border-color: var(--primary-color);
+        outline: none;
+        background-color: #fff;
+      }
+      .submit-button {
+        margin-top: 40px;
+      }
+      .submit-button button {
+        background-color: #111;
+        color: white;
+        border: none;
+        padding: 12px 24px;
+        font-size: 16px;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      .submit-button button:hover {
+        background-color: #333;
+      }
+      a {
+        color: var(--primary-color);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .info-block {
+        background-color: var(--light-gray);
+        border: 1px solid var(--border-color);
+        border-radius: 6px;
+        padding: 16px;
+        margin-bottom: 24px;
+      }
+      .side-info h2 {
+        font-size: 18px;
+        border-bottom: 1px solid #e0e0e0;
+        padding-bottom: 4px;
+        margin-top: 0;
+        margin-bottom: 12px;
+      }
+      @media (max-width: 900px) {
+        .layout {
+          flex-direction: column;
+        }
+        .side-info {
+          position: static;
+          margin-top: 40px;
+        }
+      }
+    </style>
+</head>
+<body>
+    <!-- 導航欄 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-section">
+                    <a href="index.html">
+                        <img src="./黑面琵鷺保育協會照片/bfsa logo -04.png" alt="BFSA LOGO" class="logo-img">
+                    </a>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首頁</a></li>
+                <li><a href="about.html">關於我們</a></li>
+                <li><a href="news.html">最新消息</a></li>
+                <li><a href="work.html">我們的工作</a></li>
+                <li><a href="wetland.html">濕地認養</a></li>
+                <li><a href="support.html" class="active">支持我們</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 頁面標題 -->
+    <section class="page-header hero-header">
+        <div class="hero-header-bg support-bg"></div>
+        <div class="hero-header-overlay"></div>
+        <div class="container hero-header-content">
+            <h1>支持我們</h1>
+            <p>加入會員或贊助，與我們一起守護黑面琵鷺與濕地生態！</p>
+        </div>
+    </section>
+
+    <main>
+      <div class="layout">
+        <div class="main-content">
+          <h1>加入台灣黑面琵鷺保育學會</h1>
+          <p>我們致力於保育生態、守護黑面琵鷺。誠摯邀請您的加入。</p>
+
+          <form>
+            <label>姓名</label>
+            <input type="text" />
+
+            <label>性別</label>
+            <select required>
+              <option value="" disabled selected>請選擇</option>
+              <option>男</option>
+              <option>女</option>
+            </select>
+
+            <label>生日（民國 年/月/日）</label>
+            <input type="text" placeholder="例：85/08/12" />
+
+            <label>出生地</label>
+            <input type="text" />
+
+            <label>身分證統一編號</label>
+            <input type="text" />
+
+            <label>學歷</label>
+            <input type="text" />
+
+            <label>經歷或專長</label>
+            <input type="text" />
+
+            <label>現職</label>
+            <input type="text" />
+
+            <label>通訊地址</label>
+            <input type="text" />
+
+            <label>聯絡電話</label>
+            <input type="text" />
+
+            <label>Email</label>
+            <input type="email" />
+
+            <div style="height: 32px;"></div>
+
+            <div class="info-block">
+              <strong>會費說明</strong><br>
+              入會費：500元（首次申請時繳交）<br>
+              常年會費：1,000元
+            </div>
+
+            <div class="submit-button">
+              <button type="submit">送出申請</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="side-info">
+          <div class="info-block">
+            <h2>贊助本會</h2>
+            <strong>銀行匯款</strong><br>
+            戶名：社團法人台灣黑面琵鷺保育學會<br>
+            銀行：台新銀行（812）佳里分行<br>
+            帳號：2093-01-0000222-5<br><br>
+
+            <strong>郵政劃撥</strong><br>
+            帳號：31608091<br>
+            戶名：社團法人台灣黑面琵鷺保育學會
+            <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap;">
+              <a href="https://donate.newebpay.com/taiwanbfsa/BFSAsingledonation" target="_blank" style="display:inline-block;background:#4caf50;color:#fff;padding:10px 20px;border-radius:4px;font-weight:600;text-align:center;text-decoration:none;">單次捐款</a>
+              <a href="https://donate.newebpay.com/Period/taiwanbfsa/BFSAdonateregularly" target="_blank" style="display:inline-block;background:#4caf50;color:#fff;padding:10px 20px;border-radius:4px;font-weight:600;text-align:center;text-decoration:none;">定期捐款</a>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <h2>聯絡資訊</h2>
+            電話：06-7801350<br>
+            傳真：06-7801351<br>
+            地址：724 台南市七股區頂山里153之2號<br>
+            電子郵件：<a href="mailto:tnbfs001@ms38.hinet.net">tnbfs001@ms38.hinet.net</a><br>
+            網站：<a href="http://www.bfsa.org.tw" target="_blank">bfsa.org.tw</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- 頁腳 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>社團法人台灣黑面琵鷺保育學會</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> (06) 7801350</p>
+                        <p><i class="fas fa-envelope"></i> taiwan.bfsa@gmail.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 724031 台南市七股區頂山里153之2號</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>快速連結</h4>
+                    <ul>
+                        <li><a href="about.html">關於我們</a></li>
+                        <li><a href="news.html">最新消息</a></li>
+                        <li><a href="work.html">我們的工作</a></li>
+                        <li><a href="wetland.html">濕地認養</a></li>
+                        <li><a href="support.html">支持我們</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>關注我們</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/bfsaTaiwan" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>學會位置</h4>
+                    <div class="footer-map">
+                        <iframe
+                            src="https://www.google.com/maps?q=頂山國小&z=17&output=embed&markers=color:red%7C頂山國小"
+                            width="100%" height="200" style="border:0;border-radius:8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 社團法人台灣黑面琵鷺保育學會. 版權所有.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html> 
